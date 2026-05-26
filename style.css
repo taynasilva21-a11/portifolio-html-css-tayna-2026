@@ -1,1 +1,36 @@
+body{
+  background:#27F2F5;
+  strong{
+    color:red;
+  }
+  h1{
+    color:#094CC8;
+    text-align:center;
+      span{
+        border:1px solid black;
+        padding:10px;
+    }
+  }
+  p{
+    text-aling:center;
+  }
+  img{
+    display:block;
+    width:100%;
+    height:auto;
+    max-width:600px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+  footer{
+    text-aling:center;
+    strong{
+      color:blue;
+    }
+  }
+}
 
+strong{
+  color:#5209C8;
+}
+    
